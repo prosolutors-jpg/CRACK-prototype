@@ -61,3 +61,9 @@ h1{margin:0;font-size:24px;font-weight:600;text-align:center}
 @media (max-width:760px){.pad{padding:16px}.top-logo{height:44px}.stage{padding:16px}.foot{flex-direction:column;align-items:flex-start}}
 /* ≤480: phones */
 @media (max-width:480px){.hide-p{display:none}.pad{padding:12px}.card{padding:20px 16px}.top-logo{height:40px}h1{font-size:20px}.pair-tile{width:48px;height:48px}.steps{font-size:11px}}
+
+/* fits the screen height: no page scroll unless the content really cannot fit */
+.app{height:100vh;height:100dvh;min-height:0;overflow-y:auto}
+@media (max-height:860px){.top{padding-top:12px;padding-bottom:12px}.top-logo{height:44px}.foot{padding-top:10px;padding-bottom:10px}.stage{padding-top:8px;padding-bottom:8px}.card{padding-top:22px;padding-bottom:22px}.steps{margin-bottom:16px}.pair{margin-bottom:12px}.points{margin-bottom:16px;gap:10px}.lead{margin-bottom:14px}.status{display:none}}
+@media (max-height:740px){.points small{display:none}.fine{display:none}.top-logo{height:38px}.card{padding-top:16px;padding-bottom:16px}}
+@media (max-height:620px){.foot{display:none}}
