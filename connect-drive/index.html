@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect Google Drive · CRACK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="../assets/crack-mark.png">
+<link rel="stylesheet" href="connect-drive.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="drive" viewBox="0 0 87.3 78">
+    <path fill="#0066da" d="m6.6 66.85 3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3l13.75-23.8h-27.5c0 1.55.4 3.1 1.2 4.5z"/>
+    <path fill="#00ac47" d="m43.65 25-13.75-23.8c-1.35.8-2.5 1.9-3.3 3.3l-25.4 44a9.06 9.06 0 0 0-1.2 4.5h27.5z"/>
+    <path fill="#ea4335" d="m73.55 76.8c1.35-.8 2.5-1.9 3.3-3.3l1.6-2.75 7.65-13.25c.8-1.4 1.2-2.95 1.2-4.5h-27.5l5.85 11.5z"/>
+    <path fill="#00832d" d="m43.65 25 13.75-23.8c-1.35-.8-2.9-1.2-4.5-1.2h-18.5c-1.6 0-3.15.45-4.5 1.2z"/>
+    <path fill="#2684fc" d="m59.8 53h-32.3l-13.75 23.8c1.35.8 2.9 1.2 4.5 1.2h50.8c1.6 0 3.15-.45 4.5-1.2z"/>
+    <path fill="#ffba00" d="m73.4 26.5-12.7-22c-.8-1.4-1.95-2.5-3.3-3.3l-13.75 23.8 16.15 28h27.45c0-1.55-.4-3.1-1.2-4.5z"/>
+  </symbol>
+</svg>
+<div class="app">
+  <header class="top pad">
+    <img class="top-logo" src="../assets/crack-logo-white.png" alt="CRACK Engineering Intelligence">
+    <div class="top-right"><span class="hide-p muted-light">Signed in as admin@prosolutors.com</span><a class="btn-outline" href="../login/index.html">Sign out</a></div>
+  </header>
+
+  <main class="stage">
+    <section class="card pad" aria-labelledby="t">
+      <ol class="steps" aria-label="Setup progress"><li class="done">Sign in</li><li class="now" aria-current="step">Connect Drive</li><li>Dashboard</li></ol>
+
+      <div class="pair" aria-hidden="true">
+        <span class="pair-tile"><img src="../assets/crack-mark.png" alt=""></span>
+        <span class="pair-link" id="link"><i></i><i></i><i></i></span>
+        <span class="pair-tile"><svg width="30" height="27" viewBox="0 0 87.3 78"><use href="#drive"/></svg></span>
+      </div>
+
+      <!-- Step 1: not connected -->
+      <div id="state-connect">
+        <h1 id="t">Connect your Google Drive</h1>
+        <p class="lead">Your files stay in your company’s Drive. CRACK only keeps links to them.</p>
+        <ul class="points">
+          <li><span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg></span><span><b>Files and folders stay in your Drive</b><small>Nothing is copied or moved out of your company account.</small></span></li>
+          <li><span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10v6"/><path d="M9 13h6"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg></span><span><b>A folder is created for each project</b><small>Drawings, photos and invoices are filed under CRACK / Projects.</small></span></li>
+          <li><span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b>You control access from Google</b><small>Remove CRACK’s access at any time in your Google account settings.</small></span></li>
+        </ul>
+        <button type="button" class="btn-primary" id="connect"><svg width="18" height="16" viewBox="0 0 87.3 78" aria-hidden="true"><use href="#drive"/></svg><span>Connect Google Drive</span></button>
+        <a class="skip" href="../dashboard/index.html">Skip for now</a>
+        <p class="fine">You can connect Drive later from Settings. Project assets will stay empty until you do.</p>
+      </div>
+
+      <!-- Step 2: connected -->
+      <div id="state-done" hidden>
+        <h1>Google Drive connected</h1>
+        <p class="lead">CRACK will create project folders here and keep links to your files.</p>
+        <dl class="acct">
+          <div><dt>Google account</dt><dd><span class="av">AD</span>admin@prosolutors.com<span class="chip">Connected</span></dd></div>
+          <div><dt>Root folder</dt><dd><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg>CRACK / Projects</dd></div>
+        </dl>
+        <a class="btn-primary" href="../dashboard/index.html">Continue to dashboard</a>
+        <button type="button" class="skip" id="again">Use a different account</button>
+      </div>
+    </section>
+    <p class="status" id="live" role="status" aria-live="polite"></p>
+  </main>
+
+  <footer class="foot pad"><span>© 2026 CRACK Engineering Intelligence · <b>Research. Solve. Align.</b></span><span class="foot-links"><a href="#" data-soon="Privacy">Privacy</a><a href="#" data-soon="Terms">Terms</a></span></footer>
+</div>
+<script src="../assets/app.js"></script>
+<script>
+(function () {
+  var a = document.getElementById('state-connect'), b = document.getElementById('state-done'), btn = document.getElementById('connect'),
+      live = document.getElementById('live'), link = document.getElementById('link'), steps = document.querySelector('.steps');
+  btn.addEventListener('click', function () {
+    btn.disabled = true; btn.querySelector('span').textContent = 'Connecting…'; link.classList.add('go'); live.textContent = 'Connecting to Google Drive…';
+    setTimeout(function () {
+      a.hidden = true; b.hidden = false; link.classList.remove('go'); link.classList.add('ok'); live.textContent = 'Google Drive connected.';
+      steps.children[1].className = 'done'; steps.children[2].className = 'now'; b.querySelector('a').focus();
+    }, 900);
+  });
+  document.getElementById('again').addEventListener('click', function () {
+    b.hidden = true; a.hidden = false; btn.disabled = false; btn.querySelector('span').textContent = 'Connect Google Drive';
+    link.classList.remove('ok'); steps.children[1].className = 'now'; steps.children[2].className = ''; live.textContent = '';
+  });
+})();
+</script>
+</body>
+</html>
